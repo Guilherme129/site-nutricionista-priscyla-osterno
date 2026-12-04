@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nutricionista Priscyla Osterno | São José do Rio Preto</title>
+<meta name="description" content="Nutricionista Priscyla Osterno (CRN3 51852). Atendimento presencial em São José do Rio Preto e on-line. Método RESET e app NUP com mais de 500 receitas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#2F3D33;--verde-2:#45574A;--salvia:#A9B5A0;--creme:#F7F3EC;--creme-2:#EFE8DC;
+  --dourado:#B8955A;--dourado-2:#D4B98A;--texto:#2B2B28;--suave:#6C6A63;--branco:#FFFDF9;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;color:var(--texto);background:var(--creme);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:min(1180px,90%);margin:0 auto}
+.rotulo{font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:var(--dourado);font-weight:500;display:inline-flex;align-items:center;gap:.8rem}
+.rotulo::before{content:"";width:34px;height:1px;background:var(--dourado)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;color:var(--verde)}
+h2{font-size:clamp(2.2rem,4.5vw,3.4rem);margin:.8rem 0 1.4rem}
+h2 em,h1 em{font-style:italic;color:var(--dourado)}
+.btn{display:inline-flex;align-items:center;gap:.7rem;padding:1rem 2rem;border-radius:100px;font-family:var(--sans);font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;font-weight:500;transition:.35s ease;cursor:pointer;border:1px solid transparent}
+.btn-primario{background:var(--verde);color:var(--creme)}
+.btn-primario:hover{background:var(--dourado);transform:translateY(-2px);box-shadow:0 12px 30px rgba(47,61,51,.2)}
+.btn-linha{border-color:var(--verde);color:var(--verde)}
+.btn-linha:hover{background:var(--verde);color:var(--creme)}
+.btn svg{width:18px;height:18px}
+section{padding:clamp(5rem,10vw,8rem) 0}
+
+/* Cabeçalho */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.4s;padding:1.4rem 0}
+header.rolado{background:rgba(247,243,236,.94);backdrop-filter:blur(12px);padding:.8rem 0;box-shadow:0 1px 0 rgba(47,61,51,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.logo{font-family:var(--serif);font-size:1.6rem;color:var(--verde);line-height:1}
+.logo small{display:block;font-family:var(--sans);font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;color:var(--dourado);margin-top:.35rem}
+.menu{display:flex;gap:2.2rem;list-style:none;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;font-weight:400}
+.menu a{position:relative;padding:.3rem 0}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--dourado);transition:.3s}
+.menu a:hover::after{width:100%}
+.nav .btn{padding:.75rem 1.5rem;font-size:.78rem}
+.hamburguer{display:none;background:none;border:0;cursor:pointer;width:32px;height:22px;position:relative}
+.hamburguer span{position:absolute;left:0;width:100%;height:1.5px;background:var(--verde);transition:.3s}
+.hamburguer span:nth-child(1){top:0}.hamburguer span:nth-child(2){top:10px}.hamburguer span:nth-child(3){top:20px}
+
+/* Hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding:8rem 0 5rem;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-12%;top:-10%;width:60vw;height:60vw;border-radius:50%;background:radial-gradient(circle,var(--creme-2) 0%,transparent 70%);z-index:-1}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:5rem;align-items:center}
+.hero h1{font-size:clamp(2.8rem,6vw,5rem);margin:1.4rem 0 1.6rem}
+.hero p.lead{font-size:1.12rem;color:var(--suave);max-width:520px;margin-bottom:2.4rem}
+.hero-acoes{display:flex;gap:1rem;flex-wrap:wrap}
+.hero-selos{display:flex;gap:2.5rem;margin-top:3.5rem;padding-top:2rem;border-top:1px solid rgba(47,61,51,.12);flex-wrap:wrap}
+.selo strong{display:block;font-family:var(--serif);font-size:1.9rem;font-weight:500;color:var(--verde);line-height:1}
+.selo span{font-size:.8rem;letter-spacing:.08em;color:var(--suave);text-transform:uppercase}
+.hero-foto{position:relative}
+.hero-foto .moldura{border-radius:260px 260px 16px 16px;overflow:hidden;aspect-ratio:4/5;background:var(--salvia)}
+.hero-foto img{width:100%;height:100%;object-fit:cover}
+.hero-foto::after{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1px solid var(--dourado-2);border-radius:260px 260px 16px 16px;z-index:-1}
+.cartao-flutuante{position:absolute;bottom:2.5rem;left:-3rem;background:var(--branco);padding:1.2rem 1.5rem;border-radius:14px;box-shadow:0 20px 50px rgba(47,61,51,.14);display:flex;gap:1rem;align-items:center;max-width:260px}
+.cartao-flutuante .ic{width:46px;height:46px;border-radius:50%;background:var(--creme-2);display:grid;place-items:center;flex-shrink:0;font-size:1.3rem}
+.cartao-flutuante b{font-family:var(--serif);font-size:1.15rem;font-weight:600;color:var(--verde);display:block;line-height:1.2}
+.cartao-flutuante small{font-size:.8rem;color:var(--suave)}
+
+/* Faixa */
+.faixa{background:var(--verde);color:var(--creme);padding:1.4rem 0;overflow:hidden}
+.faixa-trilho{display:flex;gap:3rem;white-space:nowrap;animation:correr 32s linear infinite;width:max-content}
+.faixa-trilho span{font-family:var(--serif);font-style:italic;font-size:1.5rem;display:inline-flex;align-items:center;gap:3rem}
+.faixa-trilho span::after{content:"✦";font-style:normal;color:var(--dourado-2);font-size:1rem}
+@keyframes correr{to{transform:translateX(-50%)}}
+
+/* Sobre */
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:6rem;align-items:center}
+.sobre-fotos{position:relative;padding-bottom:4rem}
+.sobre-fotos .f1{border-radius:16px;overflow:hidden;aspect-ratio:4/5;width:80%;background:var(--salvia)}
+.sobre-fotos .f2{position:absolute;right:0;bottom:0;width:52%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:10px solid var(--creme);background:var(--creme-2)}
+.sobre-fotos img{width:100%;height:100%;object-fit:cover}
+.sobre p{color:var(--suave);margin-bottom:1.2rem}
+.registro{display:inline-flex;gap:.8rem;align-items:center;margin:1rem 0 2rem;padding:.7rem 1.2rem;border:1px solid var(--dourado-2);border-radius:100px;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;color:var(--verde)}
+.assinatura{font-family:var(--serif);font-style:italic;font-size:2rem;color:var(--dourado);margin-top:1rem}
+
+/* Serviços */
+.servicos{background:var(--branco)}
+.titulo-centro{text-align:center;max-width:700px;margin:0 auto 4rem}
+.titulo-centro .rotulo::after{content:"";width:34px;height:1px;background:var(--dourado)}
+.titulo-centro p{color:var(--suave)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.card{background:var(--creme);border-radius:18px;padding:2.8rem 2.2rem;transition:.4s;position:relative;overflow:hidden;border:1px solid transparent}
+.card:hover{transform:translateY(-6px);border-color:var(--dourado-2);box-shadow:0 24px 50px rgba(47,61,51,.08)}
+.card .num{font-family:var(--serif);font-size:3.2rem;color:var(--dourado-2);line-height:1;font-style:italic}
+.card h3{font-size:1.75rem;margin:1.2rem 0 .8rem}
+.card p{color:var(--suave);font-size:.98rem;margin-bottom:1.6rem}
+.card a.saiba{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--verde);font-weight:500;border-bottom:1px solid var(--dourado);padding-bottom:.2rem}
+
+/* RESET */
+.reset{background:var(--verde);color:var(--creme);position:relative;overflow:hidden}
+.reset::before{content:"RESET";position:absolute;right:-2rem;bottom:-4rem;font-family:var(--serif);font-size:clamp(9rem,22vw,20rem);color:rgba(255,255,255,.04);font-weight:600;line-height:1}
+.reset h2{color:var(--creme)}
+.reset-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;position:relative}
+.reset p{color:rgba(247,243,236,.75)}
+.pilares{display:grid;gap:1.2rem}
+.pilar{display:flex;gap:1.4rem;padding:1.5rem;border:1px solid rgba(212,185,138,.25);border-radius:14px;transition:.3s}
+.pilar:hover{background:rgba(255,255,255,.04);border-color:var(--dourado-2)}
+.pilar .letra{font-family:var(--serif);font-size:2.4rem;color:var(--dourado-2);line-height:1;min-width:36px}
+.pilar h4{font-family:var(--serif);font-size:1.35rem;font-weight:500;margin-bottom:.2rem}
+.pilar p{font-size:.93rem}
+.reset .btn-primario{background:var(--dourado);margin-top:2rem}
+.reset .btn-primario:hover{background:var(--creme);color:var(--verde)}
+
+/* App */
+.app-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.app-visual{position:relative;display:flex;justify-content:center}
+.celular{width:280px;aspect-ratio:9/18.5;border-radius:42px;background:var(--verde);padding:12px;box-shadow:0 40px 80px rgba(47,61,51,.25);position:relative;z-index:2}
+.tela{width:100%;height:100%;border-radius:32px;background:var(--creme);overflow:hidden;display:flex;flex-direction:column}
+.tela-topo{padding:2.2rem 1.2rem 1rem;background:var(--creme-2)}
+.tela-topo b{font-family:var(--serif);font-size:1.6rem;color:var(--verde);display:block;line-height:1}
+.tela-topo small{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--dourado)}
+.receitas{padding:1rem;display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.receita{border-radius:12px;overflow:hidden;background:var(--branco)}
+.receita div{aspect-ratio:1;background-size:cover;background-position:center;background-color:var(--salvia)}
+.receita span{display:block;font-size:.62rem;padding:.35rem .5rem;color:var(--texto)}
+.app-visual::before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;background:var(--creme-2);top:50%;left:50%;transform:translate(-50%,-50%)}
+.etiqueta-500{position:absolute;top:12%;right:8%;z-index:3;background:var(--dourado);color:var(--branco);width:120px;height:120px;border-radius:50%;display:grid;place-items:center;text-align:center;font-family:var(--serif);line-height:1;box-shadow:0 14px 30px rgba(184,149,90,.35)}
+.etiqueta-500 b{font-size:2.2rem;display:block}
+.etiqueta-500 small{font-family:var(--sans);font-size:.6rem;letter-spacing:.15em;text-transform:uppercase}
+.lista{list-style:none;margin:1.6rem 0 2.4rem}
+.lista li{padding:.7rem 0 .7rem 2rem;position:relative;border-bottom:1px solid rgba(47,61,51,.08);color:var(--suave)}
+.lista li::before{content:"✦";position:absolute;left:0;color:var(--dourado)}
+
+/* Como funciona */
+.etapas{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;counter-reset:e}
+.etapa{text-align:center;padding:0 .5rem;position:relative}
+.etapa::before{counter-increment:e;content:"0" counter(e);display:grid;place-items:center;width:78px;height:78px;margin:0 auto 1.5rem;border-radius:50%;border:1px solid var(--dourado-2);font-family:var(--serif);font-size:1.6rem;color:var(--verde);background:var(--branco)}
+.etapa h4{font-family:var(--serif);font-size:1.4rem;font-weight:500;color:var(--verde);margin-bottom:.5rem}
+.etapa p{font-size:.93rem;color:var(--suave)}
+
+/* FAQ */
+.faq{background:var(--branco)}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:5rem}
+.faq-item{border-bottom:1px solid rgba(47,61,51,.12)}
+.faq-item button{width:100%;background:none;border:0;text-align:left;padding:1.5rem 0;font-family:var(--serif);font-size:1.35rem;color:var(--verde);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-item button i{font-style:normal;width:32px;height:32px;border-radius:50%;border:1px solid var(--dourado-2);display:grid;place-items:center;flex-shrink:0;transition:.3s;color:var(--dourado);font-family:var(--sans)}
+.faq-item.aberto button i{transform:rotate(45deg);background:var(--dourado);color:var(--branco)}
+.faq-resposta{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-resposta p{padding-bottom:1.5rem;color:var(--suave)}
+
+/* CTA */
+.cta{padding:0}
+.cta-box{background:linear-gradient(120deg,rgba(47,61,51,.92),rgba(47,61,51,.78)),url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1600&q=80') center/cover;border-radius:24px;padding:clamp(3rem,7vw,6rem);text-align:center;color:var(--creme);margin:0 auto;transform:translateY(5rem);position:relative;z-index:2}
+.cta-box h2{color:var(--creme);max-width:720px;margin:1rem auto 1.2rem}
+.cta-box p{color:rgba(247,243,236,.8);max-width:560px;margin:0 auto 2.4rem}
+.cta-box .btn-primario{background:var(--dourado)}
+.cta-box .btn-primario:hover{background:var(--creme);color:var(--verde)}
+
+/* Contato */
+.contato{padding-top:11rem;background:var(--creme-2)}
+.contato-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem;align-items:stretch}
+.info{display:grid;gap:1.2rem;align-content:start}
+.info-item{display:flex;gap:1.2rem;padding:1.5rem;background:var(--branco);border-radius:14px;align-items:flex-start;transition:.3s}
+.info-item:hover{box-shadow:0 14px 30px rgba(47,61,51,.08)}
+.info-item .ic{width:46px;height:46px;border-radius:50%;background:var(--creme);display:grid;place-items:center;flex-shrink:0;color:var(--dourado)}
+.info-item .ic svg{width:20px;height:20px}
+.info-item small{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--dourado);font-weight:500}
+.info-item p{color:var(--texto);font-size:1rem}
+.mapa{border-radius:18px;overflow:hidden;min-height:420px;background:var(--salvia)}
+.mapa iframe{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(.35) sepia(.12)}
+
+/* Rodapé */
+footer{background:var(--verde);color:rgba(247,243,236,.7);padding:4rem 0 2rem}
+.rodape-topo{display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap;padding-bottom:2.5rem;border-bottom:1px solid rgba(247,243,236,.12)}
+footer .logo{color:var(--creme)}
+footer .menu{gap:1.6rem}
+.social{display:flex;gap:.8rem}
+.social a{width:42px;height:42px;border-radius:50%;border:1px solid rgba(212,185,138,.4);display:grid;place-items:center;color:var(--dourado-2);transition:.3s}
+.social a:hover{background:var(--dourado);color:var(--branco);border-color:var(--dourado)}
+.social svg{width:18px;height:18px}
+.rodape-base{display:flex;justify-content:space-between;padding-top:2rem;font-size:.82rem;flex-wrap:wrap;gap:1rem}
+.rodape-base a:hover{color:var(--dourado-2)}
+
+/* WhatsApp flutuante */
+.whats{position:fixed;right:1.5rem;bottom:1.5rem;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;z-index:60;box-shadow:0 10px 25px rgba(0,0,0,.2);transition:.3s}
+.whats:hover{transform:scale(1.08)}
+.whats svg{width:30px;height:30px;fill:#fff}
+
+/* Animação de entrada */
+.revelar{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s ease}
+.revelar.visivel{opacity:1;transform:none}
+
+/* Responsivo */
+@media(max-width:980px){
+  .menu,.nav>.btn{display:none}
+  .hamburguer{display:block}
+  .menu.aberto{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--creme);padding:2rem 5%;gap:1.4rem;box-shadow:0 20px 30px rgba(0,0,0,.06)}
+  .hero-grid,.sobre-grid,.reset-grid,.app-grid,.faq-grid,.contato-grid{grid-template-columns:1fr;gap:3.5rem}
+  .hero-foto{max-width:440px;margin:0 auto}
+  .cartao-flutuante{left:0}
+  .cards{grid-template-columns:1fr}
+  .etapas{grid-template-columns:1fr 1fr;row-gap:3rem}
+  .sobre-fotos{max-width:480px}
+}
+@media(max-width:560px){
+  body{font-size:16px}
+  .etapas{grid-template-columns:1fr}
+  .hero-selos{gap:1.6rem}
+  .btn{padding:.9rem 1.5rem}
+  .etiqueta-500{right:0}
+}
+</style>
+</head>
+<body>
+
+<header id="topo">
+  <div class="container nav">
+    <a href="#inicio" class="logo">Priscyla Osterno<small>Nutricionista</small></a>
+    <ul class="menu" id="menu">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#atendimento">Atendimento</a></li>
+      <li><a href="#reset">RESET</a></li>
+      <li><a href="#app">App NUP</a></li>
+      <li><a href="#faq">Dúvidas</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <a href="https://wa.me/5517991975994?text=Ol%C3%A1%2C%20Priscyla!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn btn-primario">Agendar consulta</a>
+    <button class="hamburguer" id="hamburguer" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div class="revelar">
+      <span class="rotulo">Nutrição presencial e on-line</span>
+      <h1>Comer bem pode ser <em>leve, prático</em> e feito para a sua rotina.</h1>
+      <p class="lead">Acompanhamento nutricional individualizado, com estratégia, carinho e sem terrorismo nutricional. Atendimento em São José do Rio Preto e on-line para todo o Brasil.</p>
+      <div class="hero-acoes">
+        <a href="https://wa.me/5517991975994?text=Ol%C3%A1%2C%20Priscyla!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn btn-primario">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a href="#reset" class="btn btn-linha">Conhecer o RESET</a>
+      </div>
+      <div class="hero-selos">
+        <div class="selo"><strong>CRN3</strong><span>51852</span></div>
+        <div class="selo"><strong>+500</strong><span>receitas no app</span></div>
+        <div class="selo"><strong>2</strong><span>formatos de consulta</span></div>
+      </div>
+    </div>
+    <div class="hero-foto revelar">
+      <div class="moldura"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=80" alt="Nutricionista Priscyla Osterno"></div>
+      <div class="cartao-flutuante">
+        <div class="ic">🍉</div>
+        <div><b>App NUP</b><small>+500 receitas práticas e saborosas</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true">
+  <div class="faixa-trilho">
+    <span>Reeducação alimentar</span><span>Emagrecimento saudável</span><span>Método RESET</span><span>Consultas on-line</span><span>Presencial em Rio Preto</span><span>Receitas práticas</span>
+    <span>Reeducação alimentar</span><span>Emagrecimento saudável</span><span>Método RESET</span><span>Consultas on-line</span><span>Presencial em Rio Preto</span><span>Receitas práticas</span>
+  </div>
+</div>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="container sobre-grid">
+    <div class="sobre-fotos revelar">
+      <div class="f1"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80" alt="Prato saudável e colorido"></div>
+      <div class="f2"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" alt="Refeição equilibrada"></div>
+    </div>
+    <div class="revelar">
+      <span class="rotulo">Quem vai cuidar de você</span>
+      <h2>Prazer, sou a <em>Priscyla Osterno</em></h2>
+      <span class="registro">✦ Nutricionista · CRN3 51852</span>
+      <p>Acredito que a alimentação precisa caber na vida real: na correria do trabalho, nos finais de semana, nas refeições em família. Por isso, cada plano é construído junto com você, respeitando seus gostos, sua rotina e seus objetivos.</p>
+      <p>Meu trabalho une ciência e praticidade para que você conquiste resultados que permanecem, sem dietas restritivas e sem culpa. Atendo presencialmente em São José do Rio Preto e on-line, onde você estiver.</p>
+      <div class="assinatura">Priscyla Osterno</div>
+    </div>
+  </div>
+</section>
+
+<!-- ATENDIMENTO -->
+<section class="servicos" id="atendimento">
+  <div class="container">
+    <div class="titulo-centro revelar">
+      <span class="rotulo">Atendimento</span>
+      <h2>Escolha como você quer <em>ser acompanhada</em></h2>
+      <p>O mesmo cuidado e a mesma atenção, no formato que encaixa melhor na sua rotina.</p>
+    </div>
+    <div class="cards">
+      <div class="card revelar">
+        <div class="num">01</div>
+        <h3>Consulta presencial</h3>
+        <p>Atendimento no consultório em São José do Rio Preto, com avaliação completa e plano alimentar individualizado.</p>
+        <a class="saiba" href="https://wa.me/5517991975994?text=Ol%C3%A1!%20Quero%20agendar%20uma%20consulta%20presencial." target="_blank" rel="noopener">Agendar presencial</a>
+      </div>
+      <div class="card revelar">
+        <div class="num">02</div>
+        <h3>Consulta on-line</h3>
+        <p>Atendimento por videochamada para qualquer cidade, com a mesma qualidade e acompanhamento próximo.</p>
+        <a class="saiba" href="https://wa.me/5517991975994?text=Ol%C3%A1!%20Quero%20agendar%20uma%20consulta%20on-line." target="_blank" rel="noopener">Agendar on-line</a>
+      </div>
+      <div class="card revelar">
+        <div class="num">03</div>
+        <h3>Programa RESET</h3>
+        <p>Um recomeço guiado para reorganizar a alimentação, desinchar e retomar hábitos que fazem bem de verdade.</p>
+        <a class="saiba" href="#reset">Saber mais</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESET -->
+<section class="reset" id="reset">
+  <div class="container reset-grid">
+    <div class="revelar">
+      <span class="rotulo">⭐ Destaque</span>
+      <h2>Conheça o <em>RESET</em></h2>
+      <p>O RESET é o momento de dar um novo começo para o seu corpo e para a sua relação com a comida. Um acompanhamento com foco em organização, constância e resultados visíveis, sem complicação.</p>
+      <p>Quer saber todos os detalhes? Confira os Destaques no Instagram ou fale direto comigo.</p>
+      <a href="https://wa.me/5517991975994?text=Ol%C3%A1%2C%20Priscyla!%20Quero%20saber%20mais%20sobre%20o%20RESET." target="_blank" rel="noopener" class="btn btn-primario">Quero fazer o RESET</a>
+    </div>
+    <div class="pilares revelar">
+      <div class="pilar"><div class="letra">R</div><div><h4>Reorganizar</h4><p>Rotina alimentar estruturada e possível de seguir.</p></div></div>
+      <div class="pilar"><div class="letra">E</div><div><h4>Equilibrar</h4><p>Escolhas nutritivas sem cortar o prazer de comer.</p></div></div>
+      <div class="pilar"><div class="letra">S</div><div><h4>Sustentar</h4><p>Hábitos que permanecem depois do programa.</p></div></div>
+      <div class="pilar"><div class="letra">T</div><div><h4>Transformar</h4><p>Mais energia, disposição e confiança no dia a dia.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- APP -->
+<section id="app">
+  <div class="container app-grid">
+    <div class="app-visual revelar">
+      <div class="celular">
+        <div class="tela">
+          <div class="tela-topo"><small>App</small><b>NUP</b></div>
+          <div class="receitas">
+            <div class="receita"><div style="background-image:url('https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=300&q=60')"></div><span>Salada nutritiva</span></div>
+            <div class="receita"><div style="background-image:url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=300&q=60')"></div><span>Bowl proteico</span></div>
+            <div class="receita"><div style="background-image:url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=300&q=60')"></div><span>Café da manhã</span></div>
+            <div class="receita"><div style="background-image:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=300&q=60')"></div><span>Jantar leve</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="etiqueta-500"><div><b>+500</b><small>receitas</small></div></div>
+    </div>
+    <div class="revelar">
+      <span class="rotulo">🍉 Baixe meu app</span>
+      <h2>App <em>NUP</em>: sua nutrição na palma da mão</h2>
+      <p style="color:var(--suave)">Mais de 500 receitas saudáveis, práticas e gostosas para você nunca mais ficar sem ideia do que comer.</p>
+      <ul class="lista">
+        <li>Receitas para café, almoço, jantar e lanches</li>
+        <li>Opções rápidas para a rotina corrida</li>
+        <li>Ideias que ajudam a manter o foco no seu objetivo</li>
+      </ul>
+      <a href="https://www.instagram.com/nutripriscyla/" target="_blank" rel="noopener" class="btn btn-primario">Quero baixar o app</a>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section style="background:var(--creme-2)">
+  <div class="container">
+    <div class="titulo-centro revelar">
+      <span class="rotulo">Passo a passo</span>
+      <h2>Como funciona o <em>acompanhamento</em></h2>
+    </div>
+    <div class="etapas">
+      <div class="etapa revelar"><h4>Agendamento</h4><p>Você chama no WhatsApp e escolhe o melhor formato e horário.</p></div>
+      <div class="etapa revelar"><h4>Consulta</h4><p>Conversa detalhada sobre rotina, histórico, preferências e objetivos.</p></div>
+      <div class="etapa revelar"><h4>Plano sob medida</h4><p>Estratégia alimentar personalizada e realista para o seu dia a dia.</p></div>
+      <div class="etapa revelar"><h4>Acompanhamento</h4><p>Ajustes e suporte para manter a constância e os resultados.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container faq-grid">
+    <div class="revelar">
+      <span class="rotulo">Dúvidas frequentes</span>
+      <h2>Ficou com alguma <em>dúvida?</em></h2>
+      <p style="color:var(--suave);margin-bottom:2rem">Reuni as perguntas mais comuns. Se a sua não estiver aqui, é só me chamar.</p>
+      <a href="https://wa.me/5517991975994?text=Ol%C3%A1%2C%20Priscyla!%20Tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener" class="btn btn-linha">Tirar uma dúvida</a>
+    </div>
+    <div class="revelar">
+      <div class="faq-item"><button>A consulta on-line funciona tão bem quanto a presencial?<i>+</i></button><div class="faq-resposta"><p>Sim. A consulta on-line segue o mesmo cuidado da presencial: conversa completa, plano individualizado e acompanhamento próximo, onde você estiver.</p></div></div>
+      <div class="faq-item"><button>Onde fica o consultório?<i>+</i></button><div class="faq-resposta"><p>R. Jaír Martins Mil Homens, 500 - Vila Bom Jesus, São José do Rio Preto - SP.</p></div></div>
+      <div class="faq-item"><button>O que é o RESET?<i>+</i></button><div class="faq-resposta"><p>É um programa para reorganizar a alimentação e retomar bons hábitos. Os detalhes estão nos Destaques do Instagram @nutripriscyla, ou você pode perguntar pelo WhatsApp.</p></div></div>
+      <div class="faq-item"><button>Vou precisar cortar tudo o que eu gosto?<i>+</i></button><div class="faq-resposta"><p>Não. O plano é construído com base nos seus gostos e na sua rotina, para ser leve e sustentável a longo prazo.</p></div></div>
+      <div class="faq-item"><button>Como faço para baixar o app NUP?<i>+</i></button><div class="faq-resposta"><p>O link está no perfil do Instagram @nutripriscyla. Lá você acessa mais de 500 receitas.</p></div></div>
+      <div class="faq-item"><button>Como agendo minha consulta?<i>+</i></button><div class="faq-resposta"><p>Pelo WhatsApp (17) 99197-5994. É só enviar uma mensagem que eu te passo os horários disponíveis.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="container">
+    <div class="cta-box revelar">
+      <span class="rotulo" style="color:var(--dourado-2)">Comece agora</span>
+      <h2>O melhor momento para cuidar de você é <em>hoje</em></h2>
+      <p>Agende sua consulta presencial ou on-line e dê o primeiro passo para uma alimentação leve e cheia de resultados.</p>
+      <a href="https://wa.me/5517991975994?text=Ol%C3%A1%2C%20Priscyla!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn btn-primario">Agendar pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato">
+  <div class="container">
+    <div class="titulo-centro revelar" style="margin-bottom:3rem">
+      <span class="rotulo">Contato</span>
+      <h2>Vamos <em>conversar?</em></h2>
+    </div>
+    <div class="contato-grid">
+      <div class="info revelar">
+        <a class="info-item" href="https://wa.me/5517991975994" target="_blank" rel="noopener">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.4 1 2.9.8 3.4.8.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg></div>
+          <div><small>WhatsApp</small><p>(17) 99197-5994</p></div>
+        </a>
+        <div class="info-item">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+          <div><small>Endereço</small><p>R. Jaír Martins Mil Homens, 500 - Vila Bom Jesus<br>São José do Rio Preto - SP, 15090-080</p></div>
+        </div>
+        <a class="info-item" href="https://www.instagram.com/nutripriscyla/" target="_blank" rel="noopener">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></div>
+          <div><small>Instagram</small><p>@nutripriscyla</p></div>
+        </a>
+        <div class="info-item">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+          <div><small>Atendimento</small><p>Presencial em Rio Preto e on-line</p></div>
+        </div>
+      </div>
+      <div class="mapa revelar">
+        <iframe src="https://www.google.com/maps?q=R.+Ja%C3%ADr+Martins+Mil+Homens,+500+-+Vila+Bom+Jesus,+S%C3%A3o+Jos%C3%A9+do+Rio+Preto+-+SP,+15090-080&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa do consultório"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="rodape-topo">
+      <a href="#inicio" class="logo">Priscyla Osterno<small>Nutricionista · CRN3 51852</small></a>
+      <ul class="menu" style="display:flex;flex-wrap:wrap">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#atendimento">Atendimento</a></li>
+        <li><a href="#reset">RESET</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <div class="social">
+        <a href="https://www.instagram.com/nutripriscyla/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+        <a href="https://wa.me/5517991975994" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
+      </div>
+    </div>
+    <div class="rodape-base">
+      <span>© <span id="ano"></span> Priscyla Osterno · Nutricionista. Todos os direitos reservados.</span>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </div>
+</footer>
+
+<a class="whats" href="https://wa.me/5517991975994?text=Ol%C3%A1%2C%20Priscyla!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.4 1 2.9.8 3.4.8.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+</a>
+
+<script>
+document.getElementById('ano').textContent=new Date().getFullYear();
+const topo=document.getElementById('topo');
+addEventListener('scroll',()=>topo.classList.toggle('rolado',scrollY>40));
+const menu=document.getElementById('menu');
+document.getElementById('hamburguer').addEventListener('click',()=>menu.classList.toggle('aberto'));
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('aberto')));
+document.querySelectorAll('.faq-item button').forEach(b=>b.addEventListener('click',()=>{
+  const item=b.parentElement,resp=item.querySelector('.faq-resposta'),aberto=item.classList.contains('aberto');
+  document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('aberto');i.querySelector('.faq-resposta').style.maxHeight=null});
+  if(!aberto){item.classList.add('aberto');resp.style.maxHeight=resp.scrollHeight+'px'}
+}));
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visivel');obs.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.revelar').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
